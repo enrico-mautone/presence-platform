@@ -1,0 +1,12 @@
+# Cartella di compilazione generata da Cargo (contiene binari e artefatti pesanti)
+**/target
+
+# File di backup o temporanei generati da IDE / editor
+**/*.rs.bk
+*.swp
+*.swo
+.DS_Store
+
+# File locali con chiavi API BYOK o configurazioni di test personali
+.env
+*.local.json
