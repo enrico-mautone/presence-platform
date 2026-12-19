@@ -1,0 +1,16 @@
+[package]
+name = "presence-core"
+version = "0.1.0"
+edition = "2021"
+description = "Socratic & Presence Harness Engine - Zero Ghostwriting Core"
+
+[features]
+default = []
+native-providers = ["dep:reqwest"]
+test-utils = []
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+reqwest = { version = "0.12", features = ["json"], optional = true }

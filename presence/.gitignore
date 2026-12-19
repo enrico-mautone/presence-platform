@@ -1,5 +1,5 @@
 # Cartella di compilazione generata da Cargo (contiene binari e artefatti pesanti)
-**/target
+target/
 
 # File di backup o temporanei generati da IDE / editor
 **/*.rs.bk
@@ -10,3 +10,4 @@
 # File locali con chiavi API BYOK o configurazioni di test personali
 .env
 *.local.json
+
